@@ -48,3 +48,8 @@ A simpler way to join many commands, flowing on the data...
 
 **Roslyn**
 
+**Names**
+
+command, do, arrange, act, perform, fulfil, accomplish, satisfy, work, ask, 
+
+conocido, commando, comandar, arreglo, acuerdo, medida, realizar, perform
