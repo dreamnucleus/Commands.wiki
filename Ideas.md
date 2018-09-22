@@ -1,6 +1,7 @@
 A very rough list of ideas.
 
 **Semaphore**
+
 This will allow locks to be placed around a command.
 
 * Only execute one at a time in a distributed environment.
@@ -14,12 +15,15 @@ This will allow locks to be placed around a command.
 **Validation**
 
 **Caching**
+
 For read commands, a cache could be used.
 
 **Unique**
 
 **Guaranteed**
+
 Could we somehow create a way to 
+
 **Retry logic**
 
 **Sharing of data**
@@ -27,9 +31,11 @@ Could we somehow create a way to
 **Distributed Commands**
 
 **Distributed Pipeline/Notification**
+
 A notification could be sent out via a queue. There would need to be a call back mechanism to ensure the execution actually occurred.
 
 **Code Generation**
+
 Swagger...
 
 **RX**
@@ -37,6 +43,8 @@ Swagger...
 **Allow multiple handlers**
 
 **Operation**
+
 A simpler way to join many commands, flowing on the data...
 
 **Roslyn**
+
