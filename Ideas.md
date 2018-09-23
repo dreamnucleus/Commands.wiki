@@ -50,6 +50,6 @@ A simpler way to join many commands, flowing on the data...
 
 **Names**
 
-command, do, arrange, act, perform, fulfil, accomplish, satisfy, work, ask, 
+command, do, arrange, act, perform, fulfil, accomplish, satisfy, work, ask, flow, stream, result
 
-conocido, commando, comandar, arreglo, acuerdo, medida, realizar, perform
+conocido, commando, comandar, arreglo, acuerdo, medida, realizar, conquista
