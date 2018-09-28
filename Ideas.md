@@ -28,6 +28,8 @@ Could we somehow create a way to
 
 **Retry logic**
 
+Interesting... This cannot be done with pipelines or notifications... Both cannot return new result what is what we need. It is different to how ASP.NET Core did it with calling next.. This also stops caching from occuring...
+
 **Sharing of data**
 
 Interesting how to best share data between many commands. It can be done, but how best to do it without writing a lot of code.
