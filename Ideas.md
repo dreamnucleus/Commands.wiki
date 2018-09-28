@@ -9,6 +9,8 @@ This will allow locks to be placed around a command.
 * The command should be able to define its own hash. So if it was once per database row, the id of the row could be used along with the command hash.
 * There could also be a can execute function...
 
+**Build**
+Something similar to the asp.net core builder with ext methods.
 
 **Logging**
 
