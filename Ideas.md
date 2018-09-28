@@ -28,6 +28,8 @@ Could we somehow create a way to
 
 **Sharing of data**
 
+Interesting how to best share data between many commands. It can be done, but how best to do it without writing a lot of code.
+
 **Distributed Commands**
 
 **Distributed Pipeline/Notification**
