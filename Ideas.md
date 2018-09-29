@@ -60,7 +60,17 @@ Swagger...
 
 A simpler way to join many commands, flowing on the data...
 
+
+**Operation**
+
+
 **Roslyn**
+
+Using analyzers for return exceptions
+
+**Snippets**
+
+Include in the nuget
 
 **Names**
 
