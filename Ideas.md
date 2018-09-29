@@ -24,7 +24,11 @@ For read commands, a cache could be used.
 
 **Guaranteed**
 
-Could we somehow create a way to 
+Could we somehow create a way to ensure a command will be executed. Even if not on the spot but in the future. 
+
+**Checkpoints**
+
+A away to know where a certain command failed... send out 100 emails using an API and crash after 30. Easy way to know you crashed then
 
 **Retry logic**
 
