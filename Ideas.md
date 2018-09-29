@@ -72,6 +72,10 @@ Using analyzers for return exceptions
 
 Include in the nuget
 
+**ASP.NET Core**
+
+Is there a way to integrate with their pipeline. Like basically pass it off into commands automatically and let the command be the end point.
+
 **Names**
 
 command, do, arrange, act, perform, fulfil, accomplish, satisfy, work, ask, flow, stream, result
