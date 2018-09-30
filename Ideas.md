@@ -57,6 +57,9 @@ Swagger...
 
 **Allow multiple handlers**
 
+Or maybe different types of commands and just one handler which accepts them all. So you have a base command and wrapper commands which change functionality.
+
+
 **Operation**
 
 A simpler way to join many commands, flowing on the data...
@@ -75,7 +78,7 @@ Include in the nuget
 
 **ASP.NET Core**
 
-Is there a way to integrate with their pipeline. Like basically pass it off into commands automatically and let the command be the end point.
+Is there a way to integrate with their pipeline. Like basically pass it off into commands automatically and let the command be the end point. Like could just use a interface to define the routes and which commands they end up talking to.
 
 **Names**
 
